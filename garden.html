@@ -97,5 +97,16 @@ function show(i){
  document.getElementById("message").innerText=wishes[i];
 }
 </script>
+ <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="
+    const music = document.getElementById('bgMusic');
+    music.play();
+    this.innerHTML = '🎵 Music Playing';
+">
+    🎵 Play Music
+</button>
 </body>
 </html>
